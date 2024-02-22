@@ -1,3 +1,9 @@
+## Homepage
+
+*Navigation:
+
+## Company Pages Info
+
 * Company name:
 * Location:
 * Mission statement:
