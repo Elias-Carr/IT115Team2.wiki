@@ -1,6 +1,6 @@
 ## Homepage
 
-*Navigation:
+* Navigation:
 
 ## Company Pages Info
 
