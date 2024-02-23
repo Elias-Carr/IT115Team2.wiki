@@ -19,6 +19,8 @@
 
 # Google
 
+By: Marshall Corey
+
 * Company name : Google
 * Location: Queen Anne, Fremont, Kirkland
 * Mission statement:  "To organize the world’s information and make it universally accessible and useful."
