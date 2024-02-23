@@ -1,6 +1,6 @@
-## Company Pages Template
+# Company Pages Template
 
-# **Anything added to this list must be added to the html template file!**
+## **Anything added to this list must be added to the html template file!**
 
 * Company name:
 * Location:
@@ -12,40 +12,40 @@
 
 ***
 
-## Amazon
+# Amazon
 
 ***
 
-## Google
+# Google
 
 ***
 
-## Meta
+# Meta
 
 ***
 
-## Adobe
+# Adobe
 
 ***
 
-## Rokt
+# Rokt
 
 ***
 
-## Tableau Software
+# Tableau Software
 
 ***
 
-## Expedia
+# Expedia
 
 ***
 
-## Valve
+# Valve
 
 ***
 
-## Nintendo of America
+# Nintendo of America
 
 ***
 
-## Warner Bros. Discovery
+# Warner Bros. Discovery
