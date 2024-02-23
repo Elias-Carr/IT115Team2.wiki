@@ -8,7 +8,7 @@
 * Mission statement
 * Careers: IT roles/jobs
 * Benefits
-  * _Let's try to find unique benefits about the company, as opposed to things like medical or a 401(k). E.g., close to downtown, special medical benefits, parental leave, etc._
+  * _Let's try to find unique benefits about the company, as opposed to typical things like medical or a 401(k). E.g., close to downtown, special medical benefits, parental leave, etc._
 * Glassdoor rating/link
 * Link to jobs page for company
 
