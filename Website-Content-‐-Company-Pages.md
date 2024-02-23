@@ -20,7 +20,7 @@
 
 # Google
 
-By: Marshall Corey
+## By: Marshall Corey
 
 * Company name : Google
 * Location: Queen Anne, Fremont, Kirkland
@@ -70,6 +70,26 @@ By: Marshall Corey
 
 # Nintendo of America
 
-***
+## By: Marshall Corey
+
+* Company name : Nintendo of America
+* Location: Redmond
+* Mission statement:  "To create smiles through unique entertainment experiences."
+* Careers:
+  * Software Engineer
+  * Systems Administrator
+  * Web Developer
+  * Database Administrator
+  * Network Engineer
+* Unique Benefits:
+   * Tuition reimbursement
+   * Redmond Health & Wellness Center
+   * Family-forming assistance (fertility, adoption, surrogacy support)
+   * Employee discounts on Nintendo products
+   * Free or subsidized transit programs
+* Glassdoor rating/link
+   * [Nintendo of America | Glassdoor](https://www.glassdoor.com/Reviews/Nintendo-of-America-Reviews-E4173.htm)
+* Link to jobs page for company
+  * [Nintendo of America Careers](https://careers.nintendo.com/job-openings/)
 
 # Warner Bros. Discovery
