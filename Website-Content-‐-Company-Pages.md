@@ -34,7 +34,7 @@ By: Marshall Corey
 * Unique Benefits:
    * Onsite wellness centers
    * Advocacy for transgender employees
-   * Menopause Benefit
+   * Menopause Benefits
    * Four "work from anywhere" weeks per year
    * On-site snacks and meals
 * Glassdoor rating/link
