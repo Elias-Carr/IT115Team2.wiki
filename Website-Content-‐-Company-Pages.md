@@ -20,7 +20,7 @@
 
 # Google
 
-## By: Marshall Corey
+By: Marshall Corey
 
 * Company name : Google
 * Location: Queen Anne, Fremont, Kirkland
@@ -70,7 +70,7 @@
 
 # Nintendo of America
 
-## By: Marshall Corey
+By: Marshall Corey
 
 * Company name : Nintendo of America
 * Location: Redmond
