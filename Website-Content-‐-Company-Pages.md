@@ -19,6 +19,26 @@
 
 # Google
 
+* Company name : Google
+* Location: Queen Anne, Fremont, Kirkland
+* Mission statement:  "To organize the world’s information and make it universally accessible and useful."
+* Careers:
+  * Software Engineer
+  * Product Manager
+  * Data Scientist
+  * UX/UI Designer
+  * Test Engineer
+* Unique Benefits:
+   * Onsite wellness centers
+   * Advocacy for transgender employees
+   * Menopause Benefit
+   * Four "work from anywhere" weeks per year
+   * On-site snacks and meals
+* Glassdoor rating/link
+   * [Google | Glassdoor](https://www.glassdoor.com/Overview/Working-at-Google-EI_IE9079.11,17.htm)
+* Link to jobs page for company
+  * [Google Careers](https://www.google.com/about/careers/applications/)
+
 ***
 
 # Meta
