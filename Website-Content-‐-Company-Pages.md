@@ -7,8 +7,8 @@
   * _Since all of these companies are located in the Seattle area, let's mention them by their neighborhoods or cities outside of Seattle (e.g., Kirkland, Bellevue, Fremont, Downtown, etc.)_
 * Mission statement
 * Careers: IT roles/jobs
-* Glassdoor rating/link
 * Benefits
+* Glassdoor rating/link
 * Link to jobs page for company
 
 ***
