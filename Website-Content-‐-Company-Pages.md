@@ -2,11 +2,12 @@
 
 **Anything added to the template list must be added to the html template file!**
 
-* Company name:
-* Location:
-* Mission statement:
-* Careers: IT roles/jobs:
-* Glassdoor rating/link:
+* Company name
+* Location
+  * _Since all of these companies are located in the Seattle area, let's mention them by their neighborhoods or cities outside of seattle (e.g., Kirkland, Bellevue, Fremont, Downtown, etc.)_
+* Mission statement
+* Careers: IT roles/jobs
+* Glassdoor rating/link
 * Benefits
 * Link to jobs page for company
 
