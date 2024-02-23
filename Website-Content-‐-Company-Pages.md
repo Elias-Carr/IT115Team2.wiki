@@ -4,7 +4,7 @@
 
 * Company name
 * Location
-  * _Since all of these companies are located in the Seattle area, let's mention them by their neighborhoods or cities outside of Seattle (e.g., Kirkland, Bellevue, Fremont, Downtown, etc.)_
+  * _Since all of these companies are located in the Seattle area, let's mention them by their neighborhood or if they're in a city outside of Seattle (e.g., Kirkland, Bellevue, Fremont, Downtown, etc.)_
 * Mission statement
 * Careers: IT roles/jobs
 * Benefits
