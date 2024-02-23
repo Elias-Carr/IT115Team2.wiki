@@ -1,6 +1,6 @@
 # Company Pages Template
 
-## **Anything added to this list must be added to the html template file!**
+**Anything added to the template list must be added to the html template file!**
 
 * Company name:
 * Location:
